@@ -11,6 +11,8 @@ My coding journey, one problem at a time!
 | 1   | Two Sum | Easy |
 | 2   | Palindrome Number | Easy |
 | 3  | Roman To Integer| Easy |
+| 4  | Long Common Prefix| Easy |
+
 
 ## LeetCode Profile
 https://leetcode.com/u/Asvitha19/
