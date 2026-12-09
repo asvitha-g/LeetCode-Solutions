@@ -12,6 +12,8 @@ My coding journey, one problem at a time!
 | 2   | Palindrome Number | Easy |
 | 3  | Roman To Integer| Easy |
 | 4  | Long Common Prefix| Easy |
+| 5  | Match SubString| Hard |
+
 
 
 ## LeetCode Profile
