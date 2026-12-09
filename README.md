@@ -1,0 +1,15 @@
+My coding journey, one problem at a time!
+
+- **Language:** Python 3
+- **Platform:** LeetCode
+- **Focus:** Problem Solving & DSA
+
+## Problems Solved
+
+| No. | Problem | Difficulty |
+|-----|---------|------------|
+| 1   | Two Sum | Easy |
+| 2   | Palindrome Number | Easy |
+
+## LeetCode Profile
+https://leetcode.com/u/Asvitha19/
