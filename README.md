@@ -8,11 +8,12 @@ My coding journey, one problem at a time!
 
 | No. | Problem | Difficulty |
 |-----|---------|------------|
-| 1   | Two Sum | Easy |
+| 1   | Two Sum | Medium |
 | 2   | Palindrome Number | Easy |
 | 3  | Roman To Integer| Easy |
 | 4  | Long Common Prefix| Easy |
 | 5  | Match SubString| Hard |
+| 6  | Add Two Numbers | Easy |
 
 
 
