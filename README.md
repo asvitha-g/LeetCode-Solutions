@@ -17,6 +17,7 @@ My coding journey, one problem at a time!
 | 7  | Longest Substring Without Repeating  | Medium |
 | 8  | Median of Two Sorted Arrays | Hard |
 | 9 | Longest Palindrome Substring | Medium |
+| 10 | Zigzag | Easy |
 
 
 
