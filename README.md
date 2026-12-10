@@ -14,6 +14,8 @@ My coding journey, one problem at a time!
 | 4  | Long Common Prefix| Easy |
 | 5  | Match SubString| Hard |
 | 6  | Add Two Numbers | Easy |
+| 7  | Longest Substring Without Repeating  | Medium |
+
 
 
 
