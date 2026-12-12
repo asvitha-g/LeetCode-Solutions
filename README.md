@@ -19,6 +19,8 @@ My coding journey, one problem at a time!
 | 9 | Longest Palindrome Substring | Medium |
 | 10 | Zigzag | Easy |
 | 11 | Palindrome | Easy |
+| 12 | Regular Expression | Hard |
+
 
 
 
