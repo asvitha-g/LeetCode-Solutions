@@ -18,6 +18,7 @@ My coding journey, one problem at a time!
 | 8  | Median of Two Sorted Arrays | Hard |
 | 9 | Longest Palindrome Substring | Medium |
 | 10 | Zigzag | Easy |
+| 11 | Palindrome | Easy |
 
 
 
